@@ -2,7 +2,8 @@ name: Update recently merged PRs
 
 on:
   schedule:
-    - cron: "17 3 * * *"   # once a day, 03:17 UTC
+    - cron: "17 3 * * *"    # 03:17 UTC
+    - cron: "47 15 * * *"   # 15:47 UTC, a second run in case GitHub skips a scheduled one
   workflow_dispatch:
 
 permissions:
