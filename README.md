@@ -34,14 +34,14 @@ Some fixes that landed in tools developers use every day:
 <!-- PRS:START -->
 | Project | Pull request | Merged |
 |---|---|--:|
+| [**oh-my-opencode-slim**](https://github.com/alvinunreal/oh-my-opencode-slim) | [give synthetic message ids a host-sortable format](https://github.com/alvinunreal/oh-my-opencode-slim/pull/1976) | 12 Dec |
+| [**damage-calc**](https://github.com/smogon/damage-calc) | [Gen7: Ignore attacker's breakable ability for ability-ignoring moves](https://github.com/smogon/damage-calc/pull/874) | 12 Dec |
+| [**strictdoc**](https://github.com/strictdoc-project/strictdoc) | [keep fields hidden by the first view when writing a document](https://github.com/strictdoc-project/strictdoc/pull/3527) | 12 Dec |
 | [**t3code**](https://github.com/pingdotgg/t3code) | [go.mod no longer previews as audio; go.sum and go.work preview as text](https://github.com/pingdotgg/t3code/pull/54136) | 12 Dec |
 | [**easyread**](https://github.com/Edwardxlai/easyread) | [use a random suffix for write\_json\_atomic temp files](https://github.com/Edwardxlai/easyread/pull/225) | 12 Dec |
 | [**ha_hatch**](https://github.com/dahlb/ha_hatch) | [accept awscrt keyword arguments in MQTT interrupted/resumed callbacks](https://github.com/dahlb/ha_hatch/pull/403) | 11 Dec |
 | [**memsearch**](https://github.com/zilliztech/memsearch) | [read installed version through mise shims](https://github.com/zilliztech/memsearch/pull/894) | 11 Dec |
 | [**pyvisa-py**](https://github.com/pyvisa/pyvisa-py) | [Fail TCPIP SOCKET open when the connection fails](https://github.com/pyvisa/pyvisa-py/pull/702) | 11 Dec |
-| [**may**](https://github.com/dannymcc/may) | [count records dated on the 1st in their own month on the dashboard and timeline charts](https://github.com/dannymcc/may/pull/463) | 10 Dec |
-| [**diyHue**](https://github.com/diyhue/diyHue) | [V2 API: keep dimming.brightness within 0-100 when bri is 255](https://github.com/diyhue/diyHue/pull/1195) | 7 Dec |
-| [**deepcode-cli**](https://github.com/lessweb/deepcode-cli) | [strip bash cwd marker when output has no trailing newline](https://github.com/lessweb/deepcode-cli/pull/418) | 7 Dec |
 <!-- PRS:END -->
 
 <sub>[All merged pull requests →](https://github.com/search?q=is%3Apr+author%3Amccalpink+is%3Amerged+-user%3Amccalpink&type=pullrequests)</sub>
