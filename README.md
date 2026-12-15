@@ -34,14 +34,14 @@ Some fixes that landed in tools developers use every day:
 <!-- PRS:START -->
 | Project | Pull request | Merged |
 |---|---|--:|
+| [**pySigma**](https://github.com/SigmaHQ/pySigma) | [Fix AttributeError when combining base64offset and windash modifiers](https://github.com/SigmaHQ/pySigma/pull/656) | 14 Dec |
+| [**korean-law-mcp**](https://github.com/chrisryugj/korean-law-mcp) | [recognize Dangun-year citations with old case codes (\#227)](https://github.com/chrisryugj/korean-law-mcp/pull/228) | 14 Dec |
+| [**code-review-graph**](https://github.com/tirth8205/code-review-graph) | [make C\# outer bindings survive the process-pool parser](https://github.com/tirth8205/code-review-graph/pull/1215) | 14 Dec |
 | [**mutmut**](https://github.com/boxed/mutmut) | [Abort when the forced fail test hits a pytest internal error or collects no tests](https://github.com/boxed/mutmut/pull/649) | 14 Dec |
 | [**pipx**](https://github.com/pypa/pipx) | [🐛 fix(uninject): keep packages the app or its plugins still need](https://github.com/pypa/pipx/pull/2759) | 14 Dec |
 | [**comark**](https://github.com/comarkdown/comark) | [open frontmatter only on a lone \`---\` line](https://github.com/comarkdown/comark/pull/697) | 14 Dec |
 | [**comark**](https://github.com/comarkdown/comark) | [write a thematic break that re-parses as one](https://github.com/comarkdown/comark/pull/698) | 14 Dec |
 | [**pi-subagents**](https://github.com/tintinweb/pi-subagents) | [emit the isolation parameter as a string enum](https://github.com/tintinweb/pi-subagents/pull/469) | 13 Dec |
-| [**calliope**](https://github.com/calliope-project/calliope) | [read\_netcdf restores the attributes of coordinates](https://github.com/calliope-project/calliope/pull/922) | 13 Dec |
-| [**pycel**](https://github.com/dgorissen/pycel) | [Fix ROUND() ties for a negative num\_digits and TRUNC() losing the last digit](https://github.com/dgorissen/pycel/pull/204) | 13 Dec |
-| [**oh-my-opencode-slim**](https://github.com/alvinunreal/oh-my-opencode-slim) | [give synthetic message ids a host-sortable format](https://github.com/alvinunreal/oh-my-opencode-slim/pull/1976) | 12 Dec |
 <!-- PRS:END -->
 
 <sub>[All merged pull requests →](https://github.com/search?q=is%3Apr+author%3Amccalpink+is%3Amerged+-user%3Amccalpink&type=pullrequests)</sub>
