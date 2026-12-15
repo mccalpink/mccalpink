@@ -48,12 +48,9 @@ Some fixes that landed in tools developers use every day:
 
 ### My projects
 
+- [**harnos**](https://harnos.app) — open-source control panel over the AI agents you already run: Claude Code, Codex and Grok. Sessions, tasks and memory in one place, one queue for everything that needs you. Early development, code opens soon.
 - [**maxogram**](https://github.com/mccalpink/maxogram) — async Python framework for bots in the Max messenger, modelled on aiogram. Typed, on PyPI.
-
-<!--
-- [**AI-OS**](https://github.com/mccalpink/ai-os) — <one line: what it is>. Open since <month year>.
--->
 
 ### Contact
 
-[didenko.it.ai@gmail.com](mailto:didenko.it.ai@gmail.com) — open to project work, remote.
+[didenko.it.ai@gmail.com](mailto:didenko.it.ai@gmail.com) · [LinkedIn](https://www.linkedin.com/in/vadim-didenko-012a85454) · [harnos.app](https://harnos.app) — open to project work, remote.
