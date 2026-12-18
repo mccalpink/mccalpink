@@ -34,14 +34,14 @@ Some fixes that landed in tools developers use every day:
 <!-- PRS:START -->
 | Project | Pull request | Merged |
 |---|---|--:|
+| [**dbhub**](https://github.com/bytebase/dbhub) | [stop reporting a nonexistent PRIMARY index](https://github.com/bytebase/dbhub/pull/585) | 18 Dec |
+| [**python-markdown2**](https://github.com/trentm/python-markdown2) | [Fix RecursionError on lines with many list markers](https://github.com/trentm/python-markdown2/pull/794) | 18 Dec |
+| [**last30days-skill**](https://github.com/mvanhorn/last30days-skill) | [run the Claude Code Stop hook through a Python launcher (\#1873)](https://github.com/mvanhorn/last30days-skill/pull/1875) | 18 Dec |
 | [**midea-local**](https://github.com/midea-lan/midea-local) | [read C0 target temperature below 17 °C from byte 13](https://github.com/midea-lan/midea-local/pull/1140) | 17 Dec |
 | [**Floppy**](https://github.com/dannyvfilms/Floppy) | [Rate one play of a rewatched movie from Plex ratings](https://github.com/dannyvfilms/Floppy/pull/2494) | 15 Dec |
 | [**pySigma**](https://github.com/SigmaHQ/pySigma) | [Fix AttributeError when combining base64offset and windash modifiers](https://github.com/SigmaHQ/pySigma/pull/656) | 14 Dec |
 | [**korean-law-mcp**](https://github.com/chrisryugj/korean-law-mcp) | [recognize Dangun-year citations with old case codes (\#227)](https://github.com/chrisryugj/korean-law-mcp/pull/228) | 14 Dec |
 | [**code-review-graph**](https://github.com/tirth8205/code-review-graph) | [make C\# outer bindings survive the process-pool parser](https://github.com/tirth8205/code-review-graph/pull/1215) | 14 Dec |
-| [**mutmut**](https://github.com/boxed/mutmut) | [Abort when the forced fail test hits a pytest internal error or collects no tests](https://github.com/boxed/mutmut/pull/649) | 14 Dec |
-| [**pipx**](https://github.com/pypa/pipx) | [🐛 fix(uninject): keep packages the app or its plugins still need](https://github.com/pypa/pipx/pull/2759) | 14 Dec |
-| [**comark**](https://github.com/comarkdown/comark) | [open frontmatter only on a lone \`---\` line](https://github.com/comarkdown/comark/pull/697) | 14 Dec |
 <!-- PRS:END -->
 
 <sub>[All merged pull requests →](https://github.com/search?q=is%3Apr+author%3Amccalpink+is%3Amerged+-user%3Amccalpink&type=pullrequests)</sub>
