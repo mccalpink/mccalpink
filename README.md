@@ -34,6 +34,7 @@ Some fixes that landed in tools developers use every day:
 <!-- PRS:START -->
 | Project | Pull request | Merged |
 |---|---|--:|
+| [**dbhub**](https://github.com/bytebase/dbhub) | [wrap FETCH FIRST and non-literal LIMIT instead of appending a second LIMIT](https://github.com/bytebase/dbhub/pull/586) | 21 Dec |
 | [**pyjson5**](https://github.com/dpranke/pyjson5) | [Keep the 0x/0X hex prefix case before parse\_int sees it](https://github.com/dpranke/pyjson5/pull/175) | 20 Dec |
 | [**tugtainer**](https://github.com/Quenary/tugtainer) | [authenticate metadata fetch after an anonymous 429](https://github.com/Quenary/tugtainer/pull/290) | 20 Dec |
 | [**opcua-asyncio**](https://github.com/FreeOpcUa/opcua-asyncio) | [import DateTime values without a timezone as UTC](https://github.com/FreeOpcUa/opcua-asyncio/pull/2170) | 18 Dec |
@@ -41,7 +42,6 @@ Some fixes that landed in tools developers use every day:
 | [**dbhub**](https://github.com/bytebase/dbhub) | [stop reporting a nonexistent PRIMARY index](https://github.com/bytebase/dbhub/pull/585) | 18 Dec |
 | [**python-markdown2**](https://github.com/trentm/python-markdown2) | [Fix RecursionError on lines with many list markers](https://github.com/trentm/python-markdown2/pull/794) | 18 Dec |
 | [**last30days-skill**](https://github.com/mvanhorn/last30days-skill) | [run the Claude Code Stop hook through a Python launcher (\#1873)](https://github.com/mvanhorn/last30days-skill/pull/1875) | 18 Dec |
-| [**midea-local**](https://github.com/midea-lan/midea-local) | [read C0 target temperature below 17 °C from byte 13](https://github.com/midea-lan/midea-local/pull/1140) | 17 Dec |
 <!-- PRS:END -->
 
 <sub>[All merged pull requests →](https://github.com/search?q=is%3Apr+author%3Amccalpink+is%3Amerged+-user%3Amccalpink&type=pullrequests)</sub>
