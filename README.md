@@ -34,14 +34,14 @@ Some fixes that landed in tools developers use every day:
 <!-- PRS:START -->
 | Project | Pull request | Merged |
 |---|---|--:|
+| [**may**](https://github.com/dannymcc/may) | [calendar feed error with maintenance schedules and literal \\n in event details](https://github.com/dannymcc/may/pull/509) | 26 Dec |
+| [**pycel**](https://github.com/dgorissen/pycel) | [Fix SUM(), ROUND() and others for a SUMPRODUCT() result](https://github.com/dgorissen/pycel/pull/259) | 26 Dec |
 | [**Floppy**](https://github.com/dannyvfilms/Floppy) | [Accept German-language YouTube Takeout exports](https://github.com/dannyvfilms/Floppy/pull/2660) | 26 Dec |
 | [**fonttools**](https://github.com/fonttools/fonttools) | [\[feaLib\] Convert LowerOpSize/UpperOpSize from twips to points in OS/2](https://github.com/fonttools/fonttools/pull/4447) | 25 Dec |
 | [**volvo2mqtt**](https://github.com/Dielee/volvo2mqtt) | [treat energy properties without value as missing](https://github.com/Dielee/volvo2mqtt/pull/344) | 24 Dec |
 | [**dbhub**](https://github.com/bytebase/dbhub) | [wrap FETCH FIRST and non-literal LIMIT instead of appending a second LIMIT](https://github.com/bytebase/dbhub/pull/586) | 21 Dec |
 | [**pyjson5**](https://github.com/dpranke/pyjson5) | [Keep the 0x/0X hex prefix case before parse\_int sees it](https://github.com/dpranke/pyjson5/pull/175) | 20 Dec |
 | [**tugtainer**](https://github.com/Quenary/tugtainer) | [authenticate metadata fetch after an anonymous 429](https://github.com/Quenary/tugtainer/pull/290) | 20 Dec |
-| [**opcua-asyncio**](https://github.com/FreeOpcUa/opcua-asyncio) | [import DateTime values without a timezone as UTC](https://github.com/FreeOpcUa/opcua-asyncio/pull/2170) | 18 Dec |
-| [**pypdf**](https://github.com/py-pdf/pypdf) | [BUG: Include font descent when auto-sizing multi-line form fields](https://github.com/py-pdf/pypdf/pull/4630) | 18 Dec |
 <!-- PRS:END -->
 
 <sub>[All merged pull requests →](https://github.com/search?q=is%3Apr+author%3Amccalpink+is%3Amerged+-user%3Amccalpink&type=pullrequests)</sub>
