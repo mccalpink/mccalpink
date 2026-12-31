@@ -34,6 +34,7 @@ Some fixes that landed in tools developers use every day:
 <!-- PRS:START -->
 | Project | Pull request | Merged |
 |---|---|--:|
+| [**solis_modbus**](https://github.com/Pho3niX90/solis_modbus) | [let Peak Max Usable Grid Power be set above 15 kW (\#610)](https://github.com/Pho3niX90/solis_modbus/pull/611) | 31 Dec |
 | [**pySigma**](https://github.com/SigmaHQ/pySigma) | [Matching: resolve nested fields and lists in correlation rules](https://github.com/SigmaHQ/pySigma/pull/721) | 28 Dec |
 | [**community.proxmox**](https://github.com/ansible-collections/community.proxmox) | [keep API tokens when tokens is not set](https://github.com/ansible-collections/community.proxmox/pull/595) | 27 Dec |
 | [**may**](https://github.com/dannymcc/may) | [calendar feed error with maintenance schedules and literal \\n in event details](https://github.com/dannymcc/may/pull/509) | 26 Dec |
@@ -41,7 +42,6 @@ Some fixes that landed in tools developers use every day:
 | [**Floppy**](https://github.com/dannyvfilms/Floppy) | [Accept German-language YouTube Takeout exports](https://github.com/dannyvfilms/Floppy/pull/2660) | 26 Dec |
 | [**fonttools**](https://github.com/fonttools/fonttools) | [\[feaLib\] Convert LowerOpSize/UpperOpSize from twips to points in OS/2](https://github.com/fonttools/fonttools/pull/4447) | 25 Dec |
 | [**volvo2mqtt**](https://github.com/Dielee/volvo2mqtt) | [treat energy properties without value as missing](https://github.com/Dielee/volvo2mqtt/pull/344) | 24 Dec |
-| [**dbhub**](https://github.com/bytebase/dbhub) | [wrap FETCH FIRST and non-literal LIMIT instead of appending a second LIMIT](https://github.com/bytebase/dbhub/pull/586) | 21 Dec |
 <!-- PRS:END -->
 
 <sub>[All merged pull requests →](https://github.com/search?q=is%3Apr+author%3Amccalpink+is%3Amerged+-user%3Amccalpink&type=pullrequests)</sub>
