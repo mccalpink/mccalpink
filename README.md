@@ -34,14 +34,14 @@ Some fixes that landed in tools developers use every day:
 <!-- PRS:START -->
 | Project | Pull request | Merged |
 |---|---|--:|
+| [**scheduler-component**](https://github.com/nielsfaber/scheduler-component) | [Reconnect dispatcher listeners when a schedule entity is re-added](https://github.com/nielsfaber/scheduler-component/pull/577) | 2 Jan |
+| [**cantools**](https://github.com/cantools/cantools) | [c\_source: write integer constants that fit int64\_t and uint64\_t](https://github.com/cantools/cantools/pull/1075) | 2 Jan |
 | [**homeassistant-solax-modbus**](https://github.com/wills106/homeassistant-solax-modbus) | [Fix Growatt EGR APX BMS1 module 1 input register mapping](https://github.com/wills106/homeassistant-solax-modbus/pull/2615) | 1 Jan |
 | [**orval**](https://github.com/orval-labs/orval) | [send Date path parameters in ISO format](https://github.com/orval-labs/orval/pull/5187) | 31 Dec |
 | [**orval**](https://github.com/orval-labs/orval) | [send boolean header parameters with the value false](https://github.com/orval-labs/orval/pull/5185) | 31 Dec |
 | [**orval**](https://github.com/orval-labs/orval) | [let a request header replace an outer one in any letter case](https://github.com/orval-labs/orval/pull/5184) | 31 Dec |
 | [**solis_modbus**](https://github.com/Pho3niX90/solis_modbus) | [let Peak Max Usable Grid Power be set above 15 kW (\#610)](https://github.com/Pho3niX90/solis_modbus/pull/611) | 31 Dec |
 | [**pySigma**](https://github.com/SigmaHQ/pySigma) | [Matching: resolve nested fields and lists in correlation rules](https://github.com/SigmaHQ/pySigma/pull/721) | 28 Dec |
-| [**community.proxmox**](https://github.com/ansible-collections/community.proxmox) | [keep API tokens when tokens is not set](https://github.com/ansible-collections/community.proxmox/pull/595) | 27 Dec |
-| [**may**](https://github.com/dannymcc/may) | [calendar feed error with maintenance schedules and literal \\n in event details](https://github.com/dannymcc/may/pull/509) | 26 Dec |
 <!-- PRS:END -->
 
 <sub>[All merged pull requests →](https://github.com/search?q=is%3Apr+author%3Amccalpink+is%3Amerged+-user%3Amccalpink&type=pullrequests)</sub>
